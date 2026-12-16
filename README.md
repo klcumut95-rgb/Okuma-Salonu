@@ -6,6 +6,8 @@
   Okuma Salonu rafta o kadar yer ayırsın. Okuduğunuz her kitap kendi sırtıyla rafa yerleşir.
 </p>
 
+<p align="center"><strong><a href="https://klcumut95-rgb.github.io/Okuma-Salonu/">▶ Hemen deneyin: klcumut95-rgb.github.io/Okuma-Salonu</a></strong></p>
+
 <p align="center">
   <img src="docs/giris.jpg" alt="Mum ışığında iki katlı kütüphane salonu ve okuma hedefi paneli" width="100%">
 </p>
